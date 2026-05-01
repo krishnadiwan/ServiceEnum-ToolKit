@@ -1,3 +1,0 @@
-Connection to 192.168.56.103 21 port [tcp/*] succeeded!
-220 (vsFTPd 2.3.4)
-221 Goodbye.
