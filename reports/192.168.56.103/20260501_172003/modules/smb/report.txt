@@ -1,0 +1,33 @@
+------------------------------------------------------------
+SMB ENUMERATION
+------------------------------------------------------------
+Target               : 192.168.56.103
+Ports                : 139/445
+------------------------------------------------------------
+Nmap evidence (snippet):
+139/tcp  open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+445/tcp  open  netbios-ssn Samba smbd 3.0.20-Debian (workgroup: WORKGROUP)
+512/tcp  open  exec        netkit-rsh rexecd
+------------------------------------------------------------
+[FINDING] Anonymous SMB share listing allowed (smbclient -L -N succeeded)
+Severity: HIGH
+Shares (snippet):
+Anonymous login successful
+
+	Sharename       Type      Comment
+	---------       ----      -------
+	print$          Disk      Printer Drivers
+	tmp             Disk      oh noes!
+	opt             Disk      
+	IPC$            IPC       IPC Service (metasploitable server (Samba 3.0.20-Debian))
+	ADMIN$          IPC       IPC Service (metasploitable server (Samba 3.0.20-Debian))
+Reconnecting with SMB1 for workgroup listing.
+Anonymous login successful
+
+	Server               Comment
+	---------            -------
+
+	Workgroup            Master
+	---------            -------
+	WORKGROUP            
+Recommendation: Disable guest listing; require auth; limit SMB to LAN/VPN.

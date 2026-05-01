@@ -1,0 +1,6 @@
+80/tcp   open  http        Apache httpd 2.2.8 ((Ubuntu) DAV/2)
+|_http-server-header: Apache/2.2.8 (Ubuntu) DAV/2
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-title: Metasploitable2 - Linux
+111/tcp  open  rpcbind
